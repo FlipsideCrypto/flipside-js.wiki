@@ -1,5 +1,3 @@
-# FlipsideJS
-
 FlipsideJS is a library of embeddable widgets that display data from the Flipside Platform API, including FCAS.
 
 To get started, request an API Key: api@flipsidecrypto.com.
