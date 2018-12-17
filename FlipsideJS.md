@@ -4,7 +4,7 @@ To get started, request an API Key: api@flipsidecrypto.com.
 
 ## Live Example
 
-[View Live FCAS Widget Example](https://jsfiddle.net/flipsidejim/f7zpd0uj/20/)
+[View Live FCAS Widget Example](https://jsfiddle.net/flipsidejim/f7zpd0uj/23/)
 
 ## Install
 
@@ -21,7 +21,7 @@ The FlipsideJS library is made available over our CDN to ensure a speedy respons
 <script>
   var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
   // To render an FCAS widget
-  flipside.createFCAS("container", "ZEC");
+  flipside.createFCAS("container", "eth");
 </script>
 ```
 
