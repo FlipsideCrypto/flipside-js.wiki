@@ -5,7 +5,7 @@ To render a Table Widget:
 <div id="container"></div>
 <script>
   var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
-  // To render an FCAS widget
+  // To render a Table widget
   flipside.createTable("container", "ZEC", {
     dark: true
   });
