@@ -1,19 +1,6 @@
 ### Live Example
 [View Live Table Widget Example](https://jsfiddle.net/flipsidejim/vsh5dq9y/7/)
 
-To render a Table Widget:
-
-```html
-<div id="container"></div>
-<script>
-  var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
-  // To render a Table widget
-  flipside.createTable("container", "ZEC", {
-    dark: true
-  });
-</script>
-```
-
 ### API
 _creatTable(id: string, symbol: string, options: object)_
 Creates a Table widget in the given DOM element ID. Widget background is transparent in order to inherit the page background color.
@@ -36,4 +23,17 @@ flipside.createTable("container", "ZEC", {
   dark: true,
   borderColor: "#737e8d"
 });
+```
+
+To render a Table Widget:
+
+```html
+<div id="container"></div>
+<script>
+  var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
+  // To render a Table widget
+  flipside.createTable("container", "ZEC", {
+    dark: true
+  });
+</script>
 ```
