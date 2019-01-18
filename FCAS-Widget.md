@@ -1,3 +1,4 @@
+### Quick Example
 To render an FCAS widget:
 
 ```html
@@ -9,7 +10,7 @@ To render an FCAS widget:
 </script>
 ```
 
-## API
+### API
 
 _createFCAS(id: string, symbol: string, options: object)_
 Creates an FCAS widget in the given DOM element ID.
