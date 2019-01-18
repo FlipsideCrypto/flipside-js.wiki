@@ -11,8 +11,8 @@ The FlipsideJS library is made available over our CDN to ensure a speedy respons
 ```
 
 ## Widget Documentation
-- [FCAS Widget]()
-- [Table Widget]()
+- [FCAS Widget](https://github.com/FlipsideCrypto/flipside-js/wiki/FCAS-Widget)
+- [Table Widget](https://github.com/FlipsideCrypto/flipside-js/wiki/Table-Widget)
 
 
 ## Building
