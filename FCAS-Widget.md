@@ -1,3 +1,16 @@
+To render an FCAS widget:
+
+```html
+<div id="container"></div>
+<script>
+  var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
+  // To render an FCAS widget
+  flipside.createFCAS("container", "ZEC");
+</script>
+```
+
+## API
+
 _createFCAS(id: string, symbol: string, options: object)_
 Creates an FCAS widget in the given DOM element ID.
 
