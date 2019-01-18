@@ -1,5 +1,3 @@
-## API
-
 _createFCAS(id: string, symbol: string, options: object)_
 Creates an FCAS widget in the given DOM element ID.
 
