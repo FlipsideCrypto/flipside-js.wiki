@@ -1,3 +1,18 @@
+### Quick Example
+To render a Table Widget:
+
+```html
+<div id="container"></div>
+<script>
+  var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
+  // To render an FCAS widget
+  flipside.createTable("container", "ZEC", {
+    dark: true
+  });
+</script>
+```
+
+### API
 _creatTable(id: string, symbol: string, options: object)_
 Creates a Table widget in the given DOM element ID. Widget background is transparent in order to inherit the page background color.
 
