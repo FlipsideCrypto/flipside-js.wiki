@@ -1,4 +1,6 @@
-### Quick Example
+### Live Example
+[View Live Table Widget Example](https://jsfiddle.net/flipsidejim/vsh5dq9y/7/)
+
 To render a Table Widget:
 
 ```html
