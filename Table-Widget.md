@@ -28,7 +28,7 @@ Creates a Table widget in the given DOM element ID. Widget background is transpa
 #### Options
 
 - `dark: boolean`: Renders the widget with white text.
-- `borderColor: string`: Hexcode of the border table border color. Defaults to "#737e8d".
+- `borderColor: string`: Hexcode of the table border color. Defaults to "#737e8d".
 
 #### Default options
 
