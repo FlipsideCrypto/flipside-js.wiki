@@ -50,12 +50,7 @@ Creates a Multi Table widget in the given DOM element ID.
 #### Options _('?' denotes an optional parameter)_
 - *assets*: A set of coins to display. This can be an array of symbols or a string of a pre-defined collection.
 ```typescript
-assets?: string | array<string> // i.e. "btc" or ["btc", "eth", "zec",...]
-```
-
-- *autoWidth*: Set to true to allow the widget to grow to the width of its container.
-```typescript
-autoWidth?: boolean
+assets?: array<string> // i.e. ["btc", "eth", "zec",...]
 ```
 
 - *columns*: Set the columns to display and their order. Valid columns: ["trend", "userActivity", "developerBehavior", "marketMaturity", "rank"]
@@ -115,7 +110,6 @@ title?: {
 trend?: {
   enabled?: boolean;
   changeOver?: number;
-  style?: object;
 }
 ```
 
@@ -124,8 +118,7 @@ trend?: {
 
 ```js
 flipside.multiTable("container", {
-  autoWidth: false,
-  assets: "btc",
+  assets: ["btc"],
   columns: ["trend", "userActivity", "developerBehavior", "marketMaturity", "rank"],
   exlusions: null,
   fontFamily: 'inherit',
@@ -145,8 +138,7 @@ flipside.multiTable("container", {
   },
   trend: {
     enabled: true,
-    changeOver: 7,
-    style: {}
+    changeOver: 7
   }
   
 });
