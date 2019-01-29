@@ -29,7 +29,7 @@ Creates an FCAS Spectrum widget in the given DOM element ID.
 ```typescript
 asset: object {
   symbol: string // i.e 'btc',
-  highlights: array<string> // comparative assets to highlight i.e ['eth', 'zec', ...]
+  highlights?: array<string> // comparative assets to highlight i.e ['eth', 'zec', ...]
 } 
 ```
 
@@ -38,7 +38,7 @@ asset: object {
 assets: array<object> [
   {
      symbol: string // asset symbol
-     highlights: array<string> // comparative assets to highlight, i.e. ["btc", "zec",...]
+     highlights?: array<string> // comparative assets to highlight, i.e. ["btc", "zec",...]
   },
   ...
 ]
