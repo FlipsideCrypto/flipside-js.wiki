@@ -114,7 +114,7 @@ flipside.multiTable("container", {
   rows: {
     alternating: true,
     alternatingColors: "#eeeeee",
-    dividers: true,
+    dividers: false,
     dividersColor: "#979797",
     style: {}
   }
