@@ -10,7 +10,12 @@ To render an FCAS Spectrum widget:
 <script>
   var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
   // To render an FCAS Spectrum widget
-  flipside.spectrum("container", {assets: "btc"});
+  flipside.spectrum("container", {
+   asset: {
+     symbol: "btc",
+     highlights: ["eth", "zrx", "zec"]
+   }
+  });
 </script>
 ```
 
