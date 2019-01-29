@@ -51,7 +51,7 @@ relatedMarkers?: {
   color?: string;
   fontFamily?: string;
   fontSize?: number | string;
-  bucketDistance?: number
+  bucketDistance?: number;
 };
 ```
 
