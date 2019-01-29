@@ -117,7 +117,7 @@ flipside.multiTable("container", {
     dividers: false,
     dividersColor: "#979797",
     style: {}
-  }
+  },
   title: {
     text: null,
     style: {}
