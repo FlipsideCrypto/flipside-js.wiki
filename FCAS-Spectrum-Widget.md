@@ -25,16 +25,19 @@ Creates an FCAS Spectrum widget in the given DOM element ID.
 - _options_: Display options for the widget
 
 #### Options _('?' denotes an optional parameter)_
-- *asset*: The asset to render.
+- *asset*: The single asset to render.
 ```typescript
-asset: string 
+asset: object {
+  symbol: string // i.e 'btc',
+  highlights: array<string> // comparative assets to highlight i.e ['eth', 'zec', ...]
+} 
 ```
 
 - *assets*: The assets to render as a carousel.
 ```typescript
 assets: array<object> [
   {
-     asset: string // asset symbol
+     symbol: string // asset symbol
      highlights: array<string> // comparative assets to highlight, i.e. ["btc", "zec",...]
   },
   ...
