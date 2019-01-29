@@ -44,7 +44,6 @@ fontFamily?: string
 ```typescript
 icon?: {
   enabled?: boolean;
-  style?: object;
 }
 ```
 
@@ -65,7 +64,6 @@ name?: {
 ```typescript
 rank?: {
   enabled?: boolean;
-  style?: object;
 }
 ```
 
@@ -93,7 +91,6 @@ spectrumPlot?: {
 trend?: {
   enabled?: boolean;
   changeOver?: number;
-  style?: object;
 }
 ```
 
@@ -106,8 +103,7 @@ flipside.spectrum("container", {
   autoWidth: false,
   fontFamily: 'inherit',
   icon: {
-    enabled: true,
-    style: {} 
+    enabled: true
   },
   mode: "light",
   name: {
@@ -115,8 +111,7 @@ flipside.spectrum("container", {
     style: {}
   },
   rank: {
-    enabled: true,
-    style: {}
+    enabled: true
   },
   relatedMarkers: {
     enabled: true,
@@ -128,8 +123,7 @@ flipside.spectrum("container", {
     enabled: true,
   },
   trend: {
-    enabled: true,
-    style: {}
+    enabled: true
   }
 });
 ```
