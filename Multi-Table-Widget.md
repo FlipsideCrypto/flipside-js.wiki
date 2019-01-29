@@ -141,7 +141,10 @@ flipside.multiTable("container", {
   },
   title: {
     text: null,
-    style: {}
+    style: { 
+      fontSize: "24px", 
+      fontWeight: 400
+    }
   },
   trend: {
     enabled: true,
