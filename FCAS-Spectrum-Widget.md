@@ -116,7 +116,10 @@ trend?: {
 
 ```js
 flipside.spectrum("container", {
-  assets: "btc",
+  asset: {
+    symbol: "btc",
+    highlights: ["eth", "zec", "zrx"]
+  },
   autoWidth: false,
   fontFamily: 'inherit',
   icon: {
