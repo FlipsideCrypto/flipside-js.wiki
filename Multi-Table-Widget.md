@@ -29,7 +29,7 @@ Creates a Multi Table widget in the given DOM element ID.
 #### Options _('?' denotes an optional parameter)_
 - *assets*: A set of coins to display. This can be an array of symbols or a string of a pre-defined collection.
 ```typescript
-assets?: string | string[]
+assets?: string | array<string> // i.e. "btc" or ["btc", "eth", "zec",...]
 ```
 
 - *autoWidth*: Set to true to allow the widget to grow to the width of its container.
@@ -39,7 +39,7 @@ autoWidth?: boolean
 
 - *columns*: Set the columns to display and their order. Valid columns: ['developerBehavior', 'marketMaturity', 'rank']
 ```typescript
-columns?: array
+columns?: array<string>
 ```
 
 - *exclusions*: Collection of asset symbols to explicitly exclude from the table.
