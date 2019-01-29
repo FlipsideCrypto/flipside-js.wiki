@@ -82,7 +82,6 @@ relatedMarkers?: {
 ```typescript
 spectrumPlot?: {
   enabled?: boolean;
-  changeOver?: number;
 }
 ```
 
