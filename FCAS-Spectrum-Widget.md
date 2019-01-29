@@ -16,7 +16,7 @@ To render an FCAS Spectrum widget:
 ## API
 
 _spectrum(id: string, options: object)_
-Creates an FCAS Spectrium widget in the given DOM element ID.
+Creates an FCAS Spectrum widget in the given DOM element ID.
 
 ### Parameters
 
@@ -24,22 +24,22 @@ Creates an FCAS Spectrium widget in the given DOM element ID.
 - _options_: Display options for the widget
 
 #### Options _('?' denotes an optional parameter)_
-- *assets*: if it's an array of assets then display as a carousel, otherwise render a single asset.
+- *assets*: The asset(s) to render. If it's an array of assets then display as a carousel, otherwise, render a single asset.
 ```typescript
 assets: string | array
 ```
 
-- *autoWidth*: set to true to allow the widget to grow to the width of its container.
+- *autoWidth*: Set to true to allow the widget to grow to the width of its container.
 ```typescript
 autoWidth?: boolean
 ```
 
-- *fontFamily*: set global font-family of the widget (defaults to inherit)
+- *fontFamily*: Set global font-family of the widget (defaults to inherit)
 ```typescript
 fontFamily?: string
 ```
 
-- *icon*: configuration options for the asset's icon
+- *icon*: Configuration options for the asset's icon
 ```typescript
 icon?: {
   enabled?: boolean;
@@ -47,12 +47,12 @@ icon?: {
 }
 ```
 
-- *mode*: sets default color styles for a dark or light background. These styles can still be overridden by subsequent styling options.
+- *mode*: Sets default color styles for a dark or light background. These styles can still be overridden by subsequent styling options.
 ```typescript
 mode?: 'light' | 'dark'
 ```
 
-- *name*: configuration options for the asset's name
+- *name*: Configuration options for the asset's name
 ```typescript
 name?: {
   enabled?: boolean;
@@ -60,7 +60,7 @@ name?: {
 }
 ```
 
-- *rank*: configuration options for the asset's rank
+- *rank*: Configuration options for the asset's rank
 ```typescript
 rank?: {
   enabled?: boolean;
@@ -68,7 +68,7 @@ rank?: {
 }
 ```
 
-- *relatedMarkers*: render related/comparative assets on the plot.
+- *relatedMarkers*: Render related/comparative assets on the plot.
 ```typescript
 relatedMarkers?: {
   enabled?: boolean;
@@ -79,7 +79,7 @@ relatedMarkers?: {
 };
 ```
 
-- *spectrumPlot*: configuration options for the asset's spectrum plot
+- *spectrumPlot*: Configuration options for the asset's spectrum plot
 ```typescript
 spectrumPlot?: {
   enabled?: boolean;
@@ -87,7 +87,7 @@ spectrumPlot?: {
 }
 ```
 
-- *trend*: configuration options for the asset's trend over "N" days
+- *trend*: Configuration options for the asset's trend over "N" days
 ```typescript
 trend?: {
   enabled?: boolean;
