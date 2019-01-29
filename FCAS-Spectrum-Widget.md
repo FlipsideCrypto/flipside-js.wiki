@@ -72,7 +72,6 @@ rank?: {
 relatedMarkers?: {
   enabled?: boolean;
   color?: string;
-  fontFamily?: string;
   fontSize?: number | string;
   bucketDistance?: number;
 };
