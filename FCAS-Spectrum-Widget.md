@@ -29,11 +29,6 @@ Creates an FCAS Spectrium widget in the given DOM element ID.
 assets: string | array
 ```
 
-- *mode*: sets default color styles for a dark or light background. These styles can still be overridden by subsequent styling options.
-```typescript
-mode?: 'light' | 'dark'
-```
-
 - *autoWidth*: set to true to allow the widget to grow to the width of its container.
 ```typescript
 autoWidth?: boolean
@@ -44,22 +39,17 @@ autoWidth?: boolean
 fontFamily?: string
 ```
 
-- *relatedMarkers*: render related/comparative assets on the plot.
-```typescript
-relatedMarkers?: {
-  enabled?: boolean;
-  color?: string;
-  fontFamily?: string;
-  fontSize?: number | string;
-  bucketDistance?: number;
-};
-```
-
 - *icon*: configuration options for the asset's icon
 ```typescript
 icon?: {
   enabled?: boolean;
+  style?: object;
 }
+```
+
+- *mode*: sets default color styles for a dark or light background. These styles can still be overridden by subsequent styling options.
+```typescript
+mode?: 'light' | 'dark'
 ```
 
 - *name*: configuration options for the asset's name
@@ -74,15 +64,19 @@ name?: {
 ```typescript
 rank?: {
   enabled?: boolean;
+  style?: object;
 }
 ```
 
-- *trend*: configuration options for the asset's trend over "n" days
+- *relatedMarkers*: render related/comparative assets on the plot.
 ```typescript
-trend?: {
+relatedMarkers?: {
   enabled?: boolean;
-  changeOver?: number;
-}
+  color?: string;
+  fontFamily?: string;
+  fontSize?: number | string;
+  bucketDistance?: number;
+};
 ```
 
 - *spectrumPlot*: configuration options for the asset's spectrum plot
@@ -92,6 +86,16 @@ spectrumPlot?: {
   changeOver?: number;
 }
 ```
+
+- *trend*: configuration options for the asset's trend over "N" days
+```typescript
+trend?: {
+  enabled?: boolean;
+  changeOver?: number;
+  style?: object;
+}
+```
+
 
 #### Default options
 
