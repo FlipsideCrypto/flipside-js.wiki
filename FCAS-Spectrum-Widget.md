@@ -119,7 +119,7 @@ flipside.spectrum("container", {
   },
   relatedMarkers: {
     enabled: true,
-    assets: ["BTC"],
+    assets: ["zec", "xrp"],
     color: "#000000",
     bucketDistance: 25
   },
