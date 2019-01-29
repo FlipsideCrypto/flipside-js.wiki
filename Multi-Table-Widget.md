@@ -1,6 +1,9 @@
 ### JS Fiddle
-[View Live Multi Table Widget Example](https://jsfiddle.net/flipsidejim/hafj7drm/)
+Detailed Multitable Widget Example:
+[View Live 'Detailed' Multi Table Widget Example](https://jsfiddle.net/flipsidejim/hafj7drm/)
 
+Thin Multitable Widget Example:
+[View Live 'Thin' Multi Table Widget Example](https://jsfiddle.net/flipsidejim/09esjko3/)
 
 ### Quick Example
 To render a Multi Table widget:
