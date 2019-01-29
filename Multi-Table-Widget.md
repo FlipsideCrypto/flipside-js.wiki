@@ -94,17 +94,26 @@ trend?: {
 ```js
 flipside.multiTable("container", {
   assets: "btc",
+  columns: ['developerBehavior', 'marketMaturity', 'rank'],
+  fontFamily: 'inherit',
+  headers: [''],
   limit: 10,
   mode: "light",
-  columns: ['developerBehavior', 'marketMaturity', 'rank'],
+  rows: {
+    alternating: true,
+    alternatingColors: "",
+    dividers: true,
+    dividersColor: "",
+    style: {}
+  }
   title: {
-      text: null,
-      style: {}
+    text: null,
+    style: {}
   },
   trend: {
-      enabled: true,
-      changeOver: 7,
-      style: {}
+    enabled: true,
+    changeOver: 7,
+    style: {}
   }
   
 });
