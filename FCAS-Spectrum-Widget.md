@@ -8,8 +8,8 @@ To render an FCAS Spectrum widget:
 <div id="container"></div>
 <script>
   var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
-  // To render an FCAS widget
-  flipside.spectrum("container", {asset: "ZEC"});
+  // To render an FCAS Spectrum widget
+  flipside.spectrum("container", {assets: "ZEC"});
 </script>
 ```
 
