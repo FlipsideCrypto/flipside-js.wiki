@@ -1,9 +1,9 @@
 ### JS Fiddle
-*"Detailed" Multi Table Widget Example:*
+*"Detailed" Multi Table Widget Example (all columns):*
 <br>
 [View Live 'Detailed' Multi Table Widget Example](https://jsfiddle.net/flipsidejim/hafj7drm/)
 
-*"Thin" Multi Table Widget Example:*
+*"Thin" Multi Table Widget Example (fewer columns):*
 <br>
 [View Live 'Thin' Multi Table Widget Example](https://jsfiddle.net/flipsidejim/09esjko3/)
 
