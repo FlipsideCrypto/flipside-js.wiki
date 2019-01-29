@@ -31,7 +31,6 @@ To render a Multi Table widget:
       text: "Top Coins"
     },
     trend: {
-      enabled: true,
       changeOver: 7
     }
   });
@@ -114,7 +113,6 @@ title?: {
 - *trend*: Configuration options for the asset's trend over "N" days
 ```typescript
 trend?: {
-  enabled?: boolean;
   changeOver?: number;
 }
 ```
@@ -147,7 +145,6 @@ flipside.multiTable("container", {
     }
   },
   trend: {
-    enabled: true,
     changeOver: 7
   }
   
