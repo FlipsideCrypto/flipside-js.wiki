@@ -102,33 +102,33 @@ trend?: {
 ```js
 flipside.spectrum("container", {
   assets: "BTC",
-  mode: "light",
   autoWidth: false,
   fontFamily: 'inherit',
+  icon: {
+    enabled: true,
+    style: {} 
+  },
+  mode: "light",
+  name: {
+    enabled: true,
+    style: {}
+  },
+  rank: {
+    enabled: true,
+    style: {}
+  },
   relatedMarkers: {
     enabled: true,
     assets: ["BTC"],
     color: "#000000",
     bucketDistance: 25
   },
-  icon: {
-    enabled: true
-  },
-  name: {
-    enabled: true,
-    style: {
-      "font-size": "20px",
-      "font-weight": "400"
-    }
-  },
-  rank: {
-    enabled: true
-  },
-  spectrum: {
+  spectrumPlot: {
     enabled: true,
   },
   trend: {
-    enabled: true
+    enabled: true,
+    style: {}
   }
 });
 ```
