@@ -103,6 +103,7 @@ trend?: {
 
 ```js
 flipside.multiTable("container", {
+  autoWidth: false,
   assets: "btc",
   columns: ["trend", "userActivity", "developerBehavior", "marketMaturity", "rank"],
   exlusions: null,
