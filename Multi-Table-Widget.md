@@ -32,9 +32,19 @@ Creates a Multi Table widget in the given DOM element ID.
 assets?: string | string[]
 ```
 
+- *autoWidth*: Set to true to allow the widget to grow to the width of its container.
+```typescript
+autoWidth?: boolean
+```
+
 - *columns*: Set the columns to display and their order. Valid columns: ['developerBehavior', 'marketMaturity', 'rank']
 ```typescript
 columns?: array
+```
+
+- *exclusions*: Collection of asset symbols to explicitly exclude from the table.
+```typescript
+exclusions?: array<string> // i.e. ["trx", "gas"]
 ```
 
 - *fontFamily*: Set global font-family of the widget (defaults to inherit)
@@ -95,6 +105,7 @@ trend?: {
 flipside.multiTable("container", {
   assets: "btc",
   columns: ['developerBehavior', 'marketMaturity', 'rank'],
+  exlusions: null,
   fontFamily: 'inherit',
   headers: [''],
   limit: 10,
