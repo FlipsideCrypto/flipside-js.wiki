@@ -20,6 +20,7 @@ To render a Multi Table widget:
     exlusions:["gas"],
     fontFamily: 'inherit',
     limit: 10,
+    page: 1,
     mode: "light",
     rows: {
       alternating: true,
@@ -86,6 +87,11 @@ limit?: number
 mode?: 'light' | 'dark'
 ```
 
+- *page*: Pagination. The page of results to display.
+```typescript
+page?: number
+```
+
 - *rows*: Configuration options for the table rows
 ```typescript
 rows?: {
@@ -124,6 +130,7 @@ flipside.multiTable("container", {
   fontFamily: 'inherit',
   headers: null,
   limit: 10,
+  page: 1,
   mode: "light",
   rows: {
     alternating: true,
