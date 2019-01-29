@@ -9,9 +9,25 @@ To render a Multi Table widget:
 <div id="container"></div>
 <script>
   var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
-  // To render an FCAS Spectrum widget
+  // To render an MultiTable widget
   flipside.multiTable("container", {
-    title: { text: "Top Coins" }
+    columns: ["trend", "userActivity", "developerBehavior", "marketMaturity", "rank"],
+    exlusions:["gas"],
+    fontFamily: 'inherit',
+    limit: 10,
+    mode: "light",
+    rows: {
+      alternating: true,
+      alternatingColors: "#eeeeee",
+      dividers: false
+    },
+    title: {
+      text: "Top Coins"
+    },
+    trend: {
+      enabled: true,
+      changeOver: 7
+    }
   });
 </script>
 ```
