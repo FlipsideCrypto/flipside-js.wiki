@@ -106,7 +106,10 @@ flipside.spectrum("container", {
   mode: "light",
   name: {
     enabled: true,
-    style: {}
+    style: {
+      fontSize: "20px",
+      fontWeight: 400
+    }
   },
   rank: {
     enabled: true
@@ -115,7 +118,8 @@ flipside.spectrum("container", {
     enabled: true,
     assets: ["zec", "xrp"],
     color: "#000000",
-    bucketDistance: 25
+    bucketDistance: 35,
+    lineDistance: 25
   },
   spectrumPlot: {
     enabled: true,
