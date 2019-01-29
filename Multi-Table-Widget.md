@@ -37,9 +37,9 @@ assets?: string | array<string> // i.e. "btc" or ["btc", "eth", "zec",...]
 autoWidth?: boolean
 ```
 
-- *columns*: Set the columns to display and their order. Valid columns: ['developerBehavior', 'marketMaturity', 'rank']
+- *columns*: Set the columns to display and their order. Valid columns: ["trend", "userActivity", "developerBehavior", "marketMaturity", "rank"]
 ```typescript
-columns?: array<string>
+columns?: array<string> // i.e. ["trend", "userActivity", "developerBehavior", "marketMaturity", "rank"]
 ```
 
 - *exclusions*: Collection of asset symbols to explicitly exclude from the table.
