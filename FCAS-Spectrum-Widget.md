@@ -1,5 +1,6 @@
 ### JS Fiddle
-[View Live FCAS Spectrum Widget Example](https://jsfiddle.net/flipsidejim/f7zpd0uj/28/)
+[View Live FCAS Spectrum Widget Example](https://jsfiddle.net/flipsidejim/edk823fb/)
+
 
 ### Quick Example
 To render an FCAS Spectrum widget:
