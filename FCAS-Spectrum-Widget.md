@@ -25,9 +25,20 @@ Creates an FCAS Spectrum widget in the given DOM element ID.
 - _options_: Display options for the widget
 
 #### Options _('?' denotes an optional parameter)_
-- *assets*: The asset(s) to render. If it's an array of assets then display as a carousel, otherwise, render a single asset.
+- *asset*: The asset to render.
 ```typescript
-assets: string | array
+asset: string 
+```
+
+- *assets*: The assets to render as a carousel.
+```typescript
+assets: array<object> [
+  {
+     asset: string // asset symbol
+     highlights: array<string> // comparative assets to highlight, i.e. ["btc", "zec",...]
+  },
+  ...
+]
 ```
 
 - *autoWidth*: Set to true to allow the widget to grow to the width of its container.
