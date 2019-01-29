@@ -1,5 +1,5 @@
 ### JS Fiddle
-[View Live Multi Table Widget Example](https://jsfiddle.net/flipsidejim/edk823fb/)
+[View Live Multi Table Widget Example](https://jsfiddle.net/flipsidejim/hafj7drm/)
 
 
 ### Quick Example
