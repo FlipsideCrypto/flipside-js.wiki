@@ -1,6 +1,10 @@
 ### JS Fiddle
-[View Live FCAS Spectrum Widget Example](https://jsfiddle.net/flipsidejim/edk823fb/)
 
+Single Asset Spectrum Widget
+[View Live FCAS Spectrum Widget Example](https://jsfiddle.net/flipsidejim/edk823fb/)
+<br>
+Multi-Asset Carousel Spectrum Widget
+[View Live FCAS Spectrum Widget Carousel Example](https://jsfiddle.net/flipsidejim/h4qn61om/)
 
 ### Quick Example
 To render an FCAS Spectrum widget:
