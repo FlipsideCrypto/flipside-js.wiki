@@ -1,5 +1,5 @@
 ### JS Fiddle
-[View Live Table Widget Example](https://jsfiddle.net/flipsidejim/vsh5dq9y/11/)
+[View Live Table Widget Example](https://jsfiddle.net/flipsidejim/vsh5dq9y)
 
 ### Quick Example
 To render a Table Widget:
