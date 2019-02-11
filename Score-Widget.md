@@ -1,5 +1,5 @@
 ### JS Fiddle
-[View Live Score Widget Example](https://jsfiddle.net/flipsidejim/09esjko3/)
+[View Live Score Widget Example](https://jsfiddle.net/flipsidejim/x4Lvzuay/)
 
 ### Quick Example
 To render a Score widget:
