@@ -9,7 +9,7 @@ To render a Score widget:
 <script>
   var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
 
-  // To render an MultiTable widget
+  // To render a Score widget
   flipside.score("container", { symbol: "eth" });
 
 </script>
