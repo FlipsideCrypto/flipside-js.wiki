@@ -11,7 +11,7 @@ The FlipsideJS library is made available over our CDN to ensure a speedy respons
 ```
 
 ## Widget Documentation
-- [Chart Widget](https://github.com/FlipsideCrypto/flipside-js/wiki/Chart-Widget)
+- [Chart Widget(coming soon)](https://github.com/FlipsideCrypto/flipside-js/wiki/Chart-Widget)
 - [FCAS Spectrum Widget](https://github.com/FlipsideCrypto/flipside-js/wiki/FCAS-Spectrum-Widget)
 - [Multi Table Widget](https://github.com/FlipsideCrypto/flipside-js/wiki/Multi-Table-Widget)
 - [Score Widget](https://github.com/FlipsideCrypto/flipside-js/wiki/Score-Widget)
