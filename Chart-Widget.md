@@ -1,3 +1,85 @@
-This widget will allow the visualization of various Flipside metrics over time.
+### JS Fiddle
 
-Coming soon!
+Line Chart (Single Series)
+<br>
+[View Line Chart Example (single series)](https://jsfiddle.net/flipsidejim/edk823fb/)
+<br>
+<br>
+Line Chart (Multiple Series)
+<br>
+[View Line Chart Example (multiple series)](https://jsfiddle.net/flipsidejim/h4qn61om/)
+
+### Quick Example
+To render a chart widget:
+
+```html
+<div id="container"></div>
+<script>
+  var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
+
+  // To render an FCAS Spectrum widget
+  flipside.chart("container", {
+    title: "Bitcoin Health",
+    series: [
+      {
+        name: "BTC FCAS",
+        symbol: "BTC",
+        metric: "fcas",
+        type: "line",
+        yAxis: 1
+      }
+    ],
+    rangeSelector: {
+      enabled: true
+    }
+  });
+</script>
+```
+
+## API
+
+_chart(id: string, options: object)_
+Creates a chart widget in the given DOM element ID.
+
+### Parameters
+
+- _id_: ID of the DOM element in which to create the widget.
+- _options_: Display options for the widget
+
+#### Options _('?' denotes an optional parameter)_
+- *title*: The title of the chart.
+```typescript
+title: string
+```
+
+- *series*: The series to render in the chart.
+```typescript
+series: array<object> [
+  {
+     name: string // name of the series
+     symbol: string // asset symbol, i.e. 'BTC'
+     metric: string // Flipside metric to render ('fcas', 'dev', 'utility', 'market_maturity')
+     type: string // type of chart series ('line')
+     yAxis: number // 0 to render on the left y-axis, 1 to render on the right y-axis
+  },
+  ...
+]
+```
+
+- *rangeSelector*: Configuration options for the date range selector
+```typescript
+rangeSelector?: {
+  enabled?: boolean;
+}
+
+#### Default options
+
+```js
+flipside.chart("container", {
+  title: null,
+  series: [],
+  rangeSelector: {
+    enabled: false
+  }
+});
+```
