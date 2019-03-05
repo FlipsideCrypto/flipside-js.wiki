@@ -52,11 +52,6 @@ Creates a chart widget in the given DOM element ID.
 axisTitles: array<string> // ["FCAS", "Dev"]
 ```
 
-- *colors*: an array of hex colors for each series (each color in the array maps to its corresponding series by index)
-```typescript
-colors: array<string> // ["#E44C27", "#7FCCC5"]
-```
-
 - *mode*: Light or dark mode.
 ```typescript
 mode: string
@@ -91,10 +86,10 @@ rangeSelector?: {
 
 ```js
 flipside.chart("container", {
+  axisTitles: null,
   title: null,
   series: [],
-  axisTitles: null,
-  colors: null,
+  mode: "light",
   rangeSelector: {
     enabled: false
   }
