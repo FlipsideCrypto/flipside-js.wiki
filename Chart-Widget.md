@@ -93,6 +93,8 @@ rangeSelector?: {
 flipside.chart("container", {
   title: null,
   series: [],
+  axisTitles: null,
+  colors: null,
   rangeSelector: {
     enabled: false
   }
