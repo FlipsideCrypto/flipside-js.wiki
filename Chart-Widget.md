@@ -47,6 +47,21 @@ Creates a chart widget in the given DOM element ID.
 - _options_: Display options for the widget
 
 #### Options _('?' denotes an optional parameter)_
+- *axisTitles*: an array of titles for each Y axis. The title at position 0 corresponds to the left y-axis, position 1 corresponds to the right y-axis.
+```typescript
+axisTitles: array<string> // ["FCAS", "Dev"]
+```
+
+- *colors*: an array of hex colors for each series (each color in the array maps to its corresponding series by index)
+```typescript
+colors: array<string> // ["#E44C27", "#7FCCC5"]
+```
+
+- *mode*: Light or dark mode.
+```typescript
+mode: string
+```
+
 - *title*: The title of the chart.
 ```typescript
 title: string
