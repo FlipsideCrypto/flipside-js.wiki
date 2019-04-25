@@ -19,8 +19,8 @@ To render an FCAS Spectrum widget:
   // To render an FCAS Spectrum widget
   flipside.spectrum("container", {
    asset: {
-     symbol: "btc",
-     highlights: ["eth", "zrx", "zec"]
+     id: 1, 
+     highlights: ["ZEC", "LTC", "ETH"]
    }
   });
 </script>
@@ -40,7 +40,7 @@ Creates an FCAS Spectrum widget in the given DOM element ID.
 - *asset*: The single asset to render.
 ```typescript
 asset: object {
-  symbol: string // i.e 'btc',
+  id: integer // asset id to symbol mapings can retrieved here: https://api-docs.flipsidecrypto.com/#operation/getAssets
   highlights?: array<string> // comparative assets to highlight i.e ['eth', 'zec', ...]
 } 
 ```
@@ -49,7 +49,7 @@ asset: object {
 ```typescript
 assets: array<object> [
   {
-     symbol: string // asset symbol
+     id: integer // // asset id to symbol mapings can retrieved here: https://api-docs.flipsidecrypto.com/#operation/getAssets
      highlights?: array<string> // comparative assets to highlight, i.e. ["btc", "zec",...]
   },
   ...
@@ -124,8 +124,8 @@ trend?: {
 ```js
 flipside.spectrum("container", {
   asset: {
-    symbol: "btc",
-    highlights: ["eth", "zec", "zrx"]
+    id: 1,
+    highlights: ["ZEC", "LTC", "ETH"]
   },
   autoWidth: false,
   fontFamily: 'inherit',
@@ -145,7 +145,6 @@ flipside.spectrum("container", {
   },
   relatedMarkers: {
     enabled: true,
-    assets: ["zec", "xrp"],
     color: "#000000",
     bucketDistance: 35,
     lineDistance: 25
