@@ -3,7 +3,8 @@
 [Dyanmic Widget demo configured to display the FCAS Spectrum Visual](https://jsfiddle.net/flipsidejim/h4qn61om/)
 
 ### Quick Example
-To render a Dynamic widget:
+To render a Dynamic widget: <br>
+_**Note**: the widgetId below is unique to each widget and will be provided to you for each widget by Flipside._
 
 ```html
 <div id="container"></div>
@@ -11,7 +12,7 @@ To render a Dynamic widget:
   var flipside = new Flipside(YOUR_FLIPSIDE_API_KEY);
   // To render an FCAS Spectrum widget
   flipside.dynamic("container", {
-     widgetId: "<widget-id>",
+     widgetId: "<widget_id>",
      asset: {
        symbol: "BTC"
      }
@@ -38,7 +39,7 @@ widgetId: string
 - *asset*: The single asset to render. Either an asset ID or symbol may be provided.
 ```typescript
 asset: object {
-  id?: integer // asset id to symbol mapings can retrieved here: https://api-docs.flipsidecrypto.com/#operation/getAssets
+  id?: integer // asset id to symbol mappings can retrieved here: https://api-docs.flipsidecrypto.com/#operation/getAssets
   symbol?: string // symbol of the asset
 }
 ```
