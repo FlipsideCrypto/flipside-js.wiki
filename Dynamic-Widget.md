@@ -12,7 +12,9 @@ To render a Dynamic widget:
   // To render an FCAS Spectrum widget
   flipside.dynamic("container", {
      widgetId: "<widget-id>",
-     assetId: "<integer id || symbol>"
+     asset: {
+       symbol: "BTC"
+     }
   });
 </script>
 ```
