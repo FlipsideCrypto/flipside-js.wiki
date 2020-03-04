@@ -1,6 +1,6 @@
 ### JS Fiddle Demo
 
-[Dyanmic Widget demo configured to display the FCAS Spectrum Visual](https://jsfiddle.net/flipsidejim/h4qn61om/)
+[Dyanmic Widget demo configured to display the FCAS Spectrum Visual](https://jsfiddle.net/flipsidejim/5a3v6brz/9/)
 
 ### Quick Example
 To render a Dynamic widget: <br>
